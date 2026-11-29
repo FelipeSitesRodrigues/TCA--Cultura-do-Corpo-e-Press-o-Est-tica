@@ -1,4 +1,6 @@
 {
+  "ganley-capa": { "de": "raw/ganley-capa.png", "largura": 1920, "ampliar": true, "cor": "natural", "q": 84, "proporcao": 1.777 },
+  "ganley-filtro": { "de": "raw/ganley-capa.png", "largura": 1920, "ampliar": true, "cor": "natural", "sat": 1.25, "brilho": 1.1, "q": 84, "proporcao": 1.777 },
   "zyzz": { "de": "raw/zyzz-1.jpg", "largura": 1300, "cor": "frio", "sat": 0.3, "brilho": 0.95, "tinta": 0.45, "proporcao": 0.9 },
   "zyzz-filtro": { "de": "raw/zyzz-1.jpg", "largura": 1300, "cor": "natural", "sat": 1.2, "brilho": 1.08, "proporcao": 0.9 },
   "menina-celular": { "de": "raw/menina-celular-alt.jpg", "largura": 1100, "cor": "frio", "brilho": 0.8 },

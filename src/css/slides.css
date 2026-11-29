@@ -3761,3 +3761,405 @@
   margin: 0;
   z-index: 5;
 }
+
+/* ==========================================================================
+   00 · CAPA EM CARDS (2026-11-29): Montserrat + liquid glass
+   ========================================================================== */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/montserrat.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+.capa2 {
+  font-family: 'Montserrat', sans-serif;
+  background:
+    radial-gradient(900px 600px at 78% 105%, rgba(30, 90, 255, 0.16), transparent 70%),
+    #06070a;
+}
+.capa2-texto {
+  position: absolute;
+  left: var(--pad-x);
+  top: 120px;
+  width: 700px;
+  z-index: 5;
+}
+.capa2-rot {
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+.capa2-tit {
+  margin-top: 34px;
+  font-size: 96px;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+.capa2-tit span,
+.capa2-tit b {
+  display: block;
+}
+.capa2-tit span {
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.5);
+}
+.capa2-tit b {
+  margin-top: 6px;
+  font-weight: 600;
+  color: #fff;
+}
+.capa2-sub {
+  margin-top: 34px;
+  max-width: 560px;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.7);
+}
+.capa2-nomes {
+  margin-top: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: 0.12em;
+}
+.capa2-orient {
+  margin-top: 22px;
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.5);
+}
+/* pílula de vidro com o brilho azul atrás (o "We are here" da referência) */
+.capa2-pilula {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 54px;
+  padding: 12px 34px 12px 12px;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 30px;
+  letter-spacing: -0.01em;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 20px 60px rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+}
+.capa2-brilho {
+  position: absolute;
+  z-index: -1;
+  left: 40px;
+  top: -120px;
+  width: 300px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(70, 200, 255, 0.85), rgba(30, 90, 255, 0.45) 55%, transparent);
+  filter: blur(36px);
+  rotate: -28deg;
+  transform: scaleX(0.55);
+}
+.capa2-icone {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: #fff;
+}
+.capa2-icone svg {
+  width: 30px;
+  height: 30px;
+  fill: #06070a;
+}
+
+/* cards */
+.cartao-v {
+  position: absolute;
+  z-index: 4;
+  overflow: hidden;
+  border-radius: 30px;
+  isolation: isolate;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+.cv-ganley {
+  left: 880px;
+  right: var(--pad-x);
+  top: 110px;
+  height: 480px;
+  background: #2a1a12;
+}
+.cv-dado,
+.cv-cerebro {
+  top: 612px;
+  height: 360px;
+  width: 454px;
+}
+.cv-dado {
+  left: 880px;
+  background:
+    radial-gradient(120% 90% at 85% 110%, rgba(255, 140, 90, 0.75), transparent 60%),
+    radial-gradient(90% 80% at 10% 0%, rgba(160, 90, 120, 0.7), transparent 65%),
+    linear-gradient(160deg, #3a2230, #b05a44);
+}
+.cv-cerebro {
+  right: var(--pad-x);
+  background:
+    radial-gradient(70% 60% at 30% 75%, rgba(60, 130, 255, 0.55), transparent 70%),
+    radial-gradient(90% 80% at 100% 0%, rgba(120, 190, 255, 0.35), transparent 60%),
+    linear-gradient(180deg, #0b1636, #07112a);
+}
+.cv-ganley img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+/* luz quente e véu escuro onde entra texto, como nos cards da referência */
+.cv-ganley::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(20, 10, 6, 0.78) 0%, rgba(20, 10, 6, 0.25) 38%, rgba(20, 10, 6, 0) 55%),
+    linear-gradient(0deg, rgba(20, 10, 6, 0.7) 0%, rgba(20, 10, 6, 0) 35%),
+    linear-gradient(200deg, rgba(255, 150, 80, 0.22), rgba(255, 120, 60, 0) 50%);
+}
+.cv-tit {
+  position: absolute;
+  left: 34px;
+  top: 28px;
+  font-size: 44px;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+.cv-tit span,
+.cv-tit b {
+  display: block;
+}
+.cv-tit span {
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.62);
+}
+.cv-tit b {
+  font-weight: 600;
+  color: #fff;
+}
+.cv-dado .cv-tit b {
+  font-size: 84px;
+  line-height: 1;
+  margin-top: 4px;
+}
+.cv-pe {
+  position: absolute;
+  left: 34px;
+  right: 34px;
+  bottom: 28px;
+  font-size: 17px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.68);
+}
+.cv-pe b {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 19px;
+  color: #fff;
+}
+.cv-ganley .cv-pe {
+  right: auto;
+  max-width: 330px;
+}
+
+/* liquid glass */
+.vidro {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.08));
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 14px 40px rgba(0, 0, 0, 0.28);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  color: #fff;
+}
+.cv-notifs {
+  position: absolute;
+  right: 34px;
+  top: 140px;
+  display: grid;
+  gap: 14px;
+  width: 400px;
+}
+.cv-notif {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px 14px 14px;
+  border-radius: 22px;
+}
+.cv-notif i {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+}
+.cv-notif i svg {
+  width: 22px;
+  height: 22px;
+  fill: #ff3b5c;
+}
+.cv-notif + .cv-notif i svg {
+  fill: none;
+  stroke: #06070a;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.cv-notif b {
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+}
+.cv-notif em {
+  display: block;
+  margin-top: 2px;
+  font-style: normal;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.cv-notif small {
+  align-self: start;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.cv-chip {
+  position: absolute;
+  right: 28px;
+  top: 30px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.cv-pessoas {
+  position: absolute;
+  right: 34px;
+  top: 150px;
+  display: flex;
+  gap: 14px;
+}
+.cv-pessoas svg {
+  width: 52px;
+  height: 73px;
+  fill: rgba(255, 255, 255, 0.28);
+}
+.cv-pessoas .acesa {
+  fill: #fff;
+  filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.7));
+}
+.cv-desenho {
+  position: absolute;
+  left: 40px;
+  right: 40px;
+  top: 120px;
+  height: 140px;
+  opacity: 0.85;
+}
+.cv-cerebro .luz-recompensa,
+.cv-cerebro .alvo {
+  opacity: 1;
+}
+.cv-rot {
+  position: absolute;
+  padding: 7px 14px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 14px;
+}
+.cv-rot::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 10px);
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 10px #fff;
+}
+.cv-chip {
+  left: 34px;
+  right: auto;
+  top: 214px;
+}
+.cv-pessoas {
+  top: 160px;
+}
+.cv-cerebro .cv-tit {
+  font-size: 40px;
+}
+.cv-desenho {
+  left: 90px;
+  right: 90px;
+  top: 128px;
+  height: 128px;
+}
+.cv-cerebro .cv-rot::after {
+  display: none;
+}
+
+/* capa com o Ganley (2026-11-29): a imagem do ChatGPT já é 16:9 com o lado esquerdo escuro */
+.capa-cheia {
+  width: 100%;
+}
+.capa-cheia .zyzz {
+  left: 150px;
+}
+.capa-cheia .zyzz > img,
+.capa-cheia .filtro-mov > img {
+  object-position: 100% 50%;
+}
+.capa-cheia .zyzz::after {
+  background:
+    linear-gradient(90deg, #06070a 0%, rgba(6, 7, 10, 0.85) 14%, rgba(6, 7, 10, 0.2) 34%, rgba(6, 7, 10, 0) 46%),
+    linear-gradient(0deg, #06070a 0%, rgba(6, 7, 10, 0) 26%);
+}
+.capa-cheia ~ .capa-texto .titulo-capa {
+  font-size: 108px;
+}
+.capa-cheia .zyzz {
+  inset: auto 0 0 auto;
+  width: 1760px;
+  height: 990px;
+}
+.capa-cheia .zyzz::after {
+  background:
+    linear-gradient(90deg, #06070a 0%, rgba(6, 7, 10, 0.85) 16%, rgba(6, 7, 10, 0.25) 34%, rgba(6, 7, 10, 0) 46%),
+    linear-gradient(0deg, #06070a 0%, rgba(6, 7, 10, 0) 24%),
+    linear-gradient(180deg, #06070a 0%, rgba(6, 7, 10, 0) 18%);
+}
+.capa-cheia ~ .capa-texto .titulo-capa {
+  font-size: 96px;
+}
+.capa-cheia ~ .capa-texto .capa-sub {
+  max-width: 640px;
+}
+.capa-cheia ~ .capa-texto .capa-nomes {
+  max-width: 700px;
+}
