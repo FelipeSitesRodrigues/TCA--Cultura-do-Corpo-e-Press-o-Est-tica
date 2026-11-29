@@ -17,7 +17,7 @@
   if (estatico) document.documentElement.classList.add('estatico')
 
   var QUEM = {
-    felipe: { nome: 'Felipe', completo: 'Felipe Rodrigues', parte: '01', titulo: 'O corpo é construído' },
+    felipe: { nome: 'Felipe', completo: 'Felipe Rodrigues', parte: '01', titulo: 'O cérebro quer aprovação' },
     davi: { nome: 'Davi', completo: 'Davi Borges', parte: '02', titulo: 'O corpo à venda' },
     gabriel: { nome: 'Gabriel', completo: 'Gabriel Macário', parte: '03', titulo: 'A tela engana' },
     brenno: { nome: 'Brenno', completo: 'Brenno Veiga', parte: '04', titulo: 'O preço e a saída' }
